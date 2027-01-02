@@ -1,0 +1,43 @@
+{
+ "slug": "dollar-vs-cuts",
+ "channel": "ML",
+ "voice": "bm_george",
+ "beats": [
+  {
+   "kicker": "THE DOLLAR",
+   "l1": "FED CUT 119 POINTS",
+   "l2": "DOLLAR NEAR ITS LOWS",
+   "vo": "The Fed has cut a hundred and nineteen basis points. The dollar is within one percent of its twelve month low."
+  },
+  {
+   "kicker": "THE NUMBERS",
+   "l1": "125.37",
+   "l2": "LOW 124.56 IN DECEMBER",
+   "vo": "The broad dollar index sits at a hundred and twenty-five point three seven. Its low for the year was a hundred and twenty-four point five six, on the ninth of December."
+  },
+  {
+   "kicker": "WHY IT DIDN'T FOLLOW",
+   "l1": "4.14% IS STILL HIGH",
+   "l2": "ELSEWHERE PAYS LESS",
+   "vo": "Because four point one four percent is still a high rate to park money at. A cut from a high level is not the same as a low rate, and the rest of the world did not raise as far."
+  },
+  {
+   "kicker": "THE REAL DRIVER",
+   "l1": "RATE DIFFERENTIAL",
+   "l2": "NOT THE HEADLINE RATE",
+   "vo": "What moves a currency is the gap against everyone else, not the direction at home. Cut alone, and the dollar barely moves. Cut while others hold, and it falls."
+  },
+  {
+   "kicker": "WHAT TO WATCH",
+   "l1": "THE GAP",
+   "l2": "NOT THE CUT",
+   "vo": "So watch the gap, not the cut. Two more cuts with the rest of the world holding would be the thing that breaks the range."
+  },
+  {
+   "kicker": "SOURCE",
+   "l1": "FRED",
+   "l2": "DTWEXBGS + DFF",
+   "vo": "Sources, the broad dollar index and the effective Fed funds rate, December twenty twenty-six, via F R E D. Not financial advice."
+  }
+ ]
+}

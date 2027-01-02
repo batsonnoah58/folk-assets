@@ -1,0 +1,43 @@
+{
+ "slug": "reserves-at-the-fed",
+ "channel": "ML",
+ "voice": "bm_george",
+ "beats": [
+  {
+   "kicker": "BANK RESERVES",
+   "l1": "$2.96 TRILLION",
+   "l2": "SITTING AT THE FED",
+   "vo": "Banks are holding two point nine six trillion dollars in reserves at the Federal Reserve."
+  },
+  {
+   "kicker": "AND IT PAYS",
+   "l1": "4.15%",
+   "l2": "ABOUT $123 BILLION A YEAR",
+   "vo": "Those reserves earn four point one five percent. On that balance, about a hundred and twenty-three billion dollars a year, risk free."
+  },
+  {
+   "kicker": "DOWN FROM",
+   "l1": "$4.28 TRILLION",
+   "l2": "IN DECEMBER 2021",
+   "vo": "The balance is down from four point two eight trillion in December twenty twenty-one. That is one point three one trillion gone."
+  },
+  {
+   "kicker": "WHY IT MATTERS",
+   "l1": "LESS RESERVES",
+   "l2": "TIGHTER PLUMBING",
+   "vo": "Reserves are the plumbing of the banking system. Less of them means less slack when a payment has to settle, which is why repo rates can jump while the policy rate sits still."
+  },
+  {
+   "kicker": "THE ODD PART",
+   "l1": "SHRINKING SHEET",
+   "l2": "STILL PAYING INTEREST",
+   "vo": "The Fed is shrinking its balance sheet and still paying interest on what is left. The bill for that comes back to the Treasury either way."
+  },
+  {
+   "kicker": "SOURCE",
+   "l1": "FRED",
+   "l2": "WRESBAL + IORB",
+   "vo": "Sources, reserve balances and the interest rate on reserve balances, December twenty twenty-six, via F R E D. Not financial advice."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "coffee-shelf",
+ "channel": "CC",
+ "voice": "bm_george",
+ "beats": [
+  {
+   "kicker": "COFFEE",
+   "l1": "BEANS FELL 22%",
+   "l2": "FROM THEIR PEAK",
+   "vo": "Coffee beans are down twenty-two percent from their peak in November twenty twenty-five."
+  },
+  {
+   "kicker": "SO WHY",
+   "l1": "IS YOUR COFFEE",
+   "l2": "STILL UP?",
+   "vo": "So why is the coffee in your cupboard still going up?"
+  },
+  {
+   "kicker": "THE SHELF PRICE",
+   "l1": "UP 50.6%",
+   "l2": "SINCE 2019",
+   "vo": "Because the shelf price is up fifty point six percent since January twenty nineteen, and it has not come back down."
+  },
+  {
+   "kicker": "WHY",
+   "l1": "ROASTERS BUY EARLY",
+   "l2": "AND SELL SLOW",
+   "vo": "Roasters buy beans months ahead on contracts. The bag you buy today was priced when beans were higher, and retail prices move down slower than they move up."
+  },
+  {
+   "kicker": "THE TELL",
+   "l1": "BEANS DOWN 22%",
+   "l2": "SHELF UP 50.6%",
+   "vo": "Beans down twenty-two percent, shelf price up fifty point six. That gap is the middleman, the contract and the shelf, not the crop."
+  },
+  {
+   "kicker": "SOURCE",
+   "l1": "FRED",
+   "l2": "COFFEE CPI + ICO",
+   "vo": "Sources, the I C O composite indicator and the coffee C P I, January twenty nineteen to November twenty twenty-six. Not financial advice."
+  }
+ ]
+}

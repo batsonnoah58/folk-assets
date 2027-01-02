@@ -1,0 +1,43 @@
+{
+ "slug": "rent-vs-prices",
+ "channel": "CC",
+ "voice": "bm_george",
+ "beats": [
+  {
+   "kicker": "HOUSING",
+   "l1": "PRICES STALLED",
+   "l2": "RENT DIDN'T",
+   "vo": "House prices have stalled. Your rent has not."
+  },
+  {
+   "kicker": "THE NUMBERS",
+   "l1": "HOMES -0.8% OFF PEAK",
+   "l2": "RENT +39% SINCE 2019",
+   "vo": "Home prices are eight tenths of a percent off their July peak. Rent is up thirty-nine percent since twenty nineteen."
+  },
+  {
+   "kicker": "WHY THE LAG",
+   "l1": "LEASES RENEW",
+   "l2": "ONCE A YEAR",
+   "vo": "Because a mortgage resets when the house sells. A rent resets when the lease renews, and that is once a year, not once a week."
+  },
+  {
+   "kicker": "THE SURVEY",
+   "l1": "OWNERS' EQUIVALENT RENT",
+   "l2": "MOVES SLOWEST",
+   "vo": "The number in the index is not what you pay. It is what the survey says a house like yours would rent for, and that figure trails the market by about a year."
+  },
+  {
+   "kicker": "WHAT IT MEANS",
+   "l1": "RENT KEEPS RISING",
+   "l2": "AFTER PRICES STOP",
+   "vo": "Which is why rent can keep climbing for a year after house prices stop. The bill arrives later than the cause."
+  },
+  {
+   "kicker": "SOURCE",
+   "l1": "BLS + CASE-SHILLER",
+   "l2": "VIA FRED",
+   "vo": "Sources, the rent of primary residence C P I and the Case-Shiller national index, January twenty nineteen to November twenty twenty-six, via F R E D. Not financial advice."
+  }
+ ]
+}
